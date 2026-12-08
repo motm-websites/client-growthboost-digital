@@ -1,0 +1,202 @@
+<footer id="footer">
+  <style>
+    #footer {
+      background: var(--brand-fg, #111111);
+      color: rgba(255,255,255,0.75);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      padding: 64px 24px 32px;
+    }
+    #footer .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    #footer .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 48px 40px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    #footer .footer-brand-col {}
+    #footer .footer-brand-logo {
+      margin-bottom: 16px;
+    }
+    #footer .footer-brand-logo [data-lpb-logo] {
+      display: block;
+    }
+    #footer .footer-tagline {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.6);
+      max-width: 280px;
+      margin: 0 0 24px;
+    }
+    #footer .footer-contact-inline {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    #footer .footer-contact-inline a {
+      color: rgba(255,255,255,0.65);
+      font-size: 0.875rem;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    #footer .footer-contact-inline a:hover {
+      color: var(--brand-accent, #1a4d8f);
+    }
+    #footer .footer-col-heading {
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      margin: 0 0 20px;
+    }
+    #footer .footer-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    #footer .footer-nav-list a {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: color 0.2s ease;
+      display: inline-block;
+    }
+    #footer .footer-nav-list a:hover {
+      color: #fff;
+    }
+    #footer .footer-cta-col {}
+    #footer .footer-cta-text {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.6);
+      margin: 0 0 20px;
+    }
+    #footer .footer-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 24px;
+      background: var(--brand-accent, #1a4d8f);
+      color: #fff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+      transition: background 0.2s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+    #footer .footer-cta-btn:hover {
+      background: var(--brand-accent-2, #133767);
+      transform: translateY(-1px);
+    }
+    #footer .footer-bottom {
+      padding-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    #footer .footer-copy {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.35);
+      margin: 0;
+    }
+    #footer .footer-legal-note {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.3);
+      margin: 0;
+      text-align: right;
+    }
+    @media (max-width: 768px) {
+      #footer .footer-top {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      #footer .footer-tagline {
+        max-width: 100%;
+      }
+      #footer .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      #footer .footer-legal-note {
+        text-align: left;
+      }
+    }
+  </style>
+
+  <div class="footer-inner">
+    <div class="footer-top">
+
+      <div class="footer-brand-col">
+        <div class="footer-brand-logo">
+          <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/growthboost-digital.png" alt="GrowthBoost Digital logo" style="max-height:32px;width:auto;object-fit:contain;display:block" loading="lazy">
+        </div>
+        <p class="footer-tagline">Helping businesses grow through smart digital strategies, honest advice, and work that actually moves the needle.</p>
+        <div class="footer-contact-inline">
+          <a href="mailto:shrutikapile16@gmail.com">shrutikapile16@gmail.com</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-heading">Navigation</p>
+        <ul class="footer-nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-cta-col">
+        <p class="footer-col-heading">Ready to grow?</p>
+        <p class="footer-cta-text">Let's talk about what your business needs and how we can help you get there.</p>
+        <a href="#contact" class="footer-cta-btn">Start a Conversation</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> All rights reserved.</p>
+      <p class="footer-legal-note">Built with care. No jargon, no fluff.</p>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      try {
+        var yearEl = document.getElementById('footer-year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        // Smooth scroll for footer anchor links
+        var footerLinks = document.querySelectorAll('#footer a[href^="#"]');
+        footerLinks.forEach(function(link) {
+          link.addEventListener('click', function(e) {
+            var href = this.getAttribute('href');
+            if (href && href.startsWith('#')) {
+              var target = document.querySelector(href);
+              if (target) {
+                e.preventDefault();
+                var offset = 80;
+                var top = target.getBoundingClientRect().top + window.scrollY - offset;
+                window.scrollTo({ top: top, behavior: 'smooth' });
+              }
+            }
+          });
+        });
+      } catch(e) {}
+    })();
+  </script>
+</footer>

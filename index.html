@@ -1,0 +1,2332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<style>img,svg,video{max-width:100%;height:auto;display:block}</style>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GrowthBoost Digital — Digital Marketing Agency</title>
+  <meta name="description" content="GrowthBoost Digital is a modern digital marketing agency offering SEO, Google Ads, Social Media Marketing, Content Marketing, Website Development, and Email Marketing at affordable pricing with measurable results.">
+  <meta property="og:title" content="GrowthBoost Digital — Digital Marketing Agency">
+  <meta property="og:description" content="GrowthBoost Digital is a modern digital marketing agency offering SEO, Google Ads, Social Media Marketing, Content Marketing, Website Development, and Email Marketing at affordable pricing with measurable results.">
+  <meta property="og:type" content="website">
+  <!-- DEPLOY STEP: replace content below with live absolute URL -->
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta name="theme-color" content="#1a4d8f">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* =====================================================
+       BRAND TOKENS & ROOT
+    ===================================================== */
+    :root {
+      --brand-bg: #ffffff;
+      --brand-fg: #111111;
+      --brand-accent: #1a4d8f;
+      --brand-accent-2: #133767;
+      --brand-accent-muted: rgba(26, 77, 143, 0.12);
+      --brand-accent-glow: rgba(26, 77, 143, 0.18);
+      --brand-surface: #f5f7fa;
+      --brand-surface-2: #edf0f5;
+      --brand-border: rgba(26, 77, 143, 0.14);
+      --brand-fg-secondary: #4a5568;
+      --brand-fg-muted: #718096;
+
+      --font-display: 'Space Grotesk', system-ui, sans-serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.08), 0 2px 6px rgba(0,0,0,0.04);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.10), 0 4px 12px rgba(0,0,0,0.05);
+      --shadow-accent: 0 4px 24px rgba(26,77,143,0.22);
+    }
+
+    /* =====================================================
+       RESET & BASE
+    ===================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      overflow-x: clip;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-x: clip;
+      background: var(--brand-bg);
+      color: var(--brand-fg);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      opacity: 0;
+      animation: pageIn 0.6s var(--ease-out) 0.05s forwards;
+    }
+
+    @keyframes pageIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    img, svg, video {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+      font-family: var(--font-display);
+      line-height: 1.15;
+      color: var(--brand-fg);
+    }
+
+    p {
+      font-family: var(--font-body);
+      color: var(--brand-fg-secondary);
+    }
+
+    ::selection {
+      background: var(--brand-accent);
+      color: #fff;
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 1rem;
+      background: var(--brand-accent);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-body);
+      font-size: 0.875rem;
+      font-weight: 600;
+      z-index: 9999;
+      transition: top 0.2s;
+    }
+    .skip-link:focus {
+      top: 1rem;
+    }
+
+    /* Focus visible */
+    :focus-visible {
+      outline: 2px solid var(--brand-accent);
+      outline-offset: 3px;
+      border-radius: 3px;
+    }
+
+    /* =====================================================
+       LAYOUT UTILITIES
+    ===================================================== */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      margin-bottom: 0.75rem;
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      font-weight: 700;
+      color: var(--brand-fg);
+      line-height: 1.15;
+      margin-bottom: 1rem;
+    }
+
+    .section-lede {
+      font-size: 1.0625rem;
+      color: var(--brand-fg-secondary);
+      max-width: 62ch;
+      line-height: 1.65;
+    }
+
+    .section-header {
+      margin-bottom: 3.5rem;
+    }
+
+    .section-header.centered {
+      text-align: center;
+    }
+
+    .section-header.centered .section-lede {
+      margin: 0 auto;
+    }
+
+    /* =====================================================
+       BUTTONS
+    ===================================================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      border: none;
+      cursor: pointer;
+      border-radius: var(--radius-md);
+      padding: 0.75rem 1.75rem;
+      transition: background 0.22s var(--ease-out),
+                  transform 0.18s var(--ease-out),
+                  box-shadow 0.22s var(--ease-out);
+      text-shadow: none;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn:active {
+      transform: translateY(0);
+    }
+
+    .btn-primary {
+      background: var(--brand-accent);
+      color: #fff;
+      box-shadow: var(--shadow-accent);
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-accent-2);
+      box-shadow: 0 6px 28px rgba(26,77,143,0.30);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--brand-accent);
+      border: 1.5px solid var(--brand-accent);
+      box-shadow: none;
+    }
+
+    .btn-secondary:hover {
+      background: var(--brand-accent-muted);
+      border-color: var(--brand-accent-2);
+      color: var(--brand-accent-2);
+    }
+
+    @media (pointer: coarse) {
+      .btn {
+        min-height: 44px;
+      }
+    }
+
+    /* =====================================================
+       SCROLL-REVEAL ANIMATIONS
+    ===================================================== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.65s var(--ease-out), transform 0.65s var(--ease-out);
+    }
+
+    .reveal.in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-left {
+      opacity: 0;
+      transform: translateX(-28px);
+      transition: opacity 0.65s var(--ease-out), transform 0.65s var(--ease-out);
+    }
+
+    .reveal-left.in {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .reveal-right {
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity 0.65s var(--ease-out), transform 0.65s var(--ease-out);
+    }
+
+    .reveal-right.in {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .stagger-1 { transition-delay: 0.06s; }
+    .stagger-2 { transition-delay: 0.12s; }
+    .stagger-3 { transition-delay: 0.18s; }
+    .stagger-4 { transition-delay: 0.24s; }
+    .stagger-5 { transition-delay: 0.30s; }
+    .stagger-6 { transition-delay: 0.36s; }
+
+    .reveal.in.stagger-1,
+    .reveal.in.stagger-2,
+    .reveal.in.stagger-3,
+    .reveal.in.stagger-4,
+    .reveal.in.stagger-5,
+    .reveal.in.stagger-6,
+    .reveal-left.in.stagger-1,
+    .reveal-left.in.stagger-2,
+    .reveal-left.in.stagger-3,
+    .reveal-left.in.stagger-4,
+    .reveal-right.in.stagger-1,
+    .reveal-right.in.stagger-2,
+    .reveal-right.in.stagger-3,
+    .reveal-right.in.stagger-4 {
+      transition-delay: 0s;
+    }
+
+    /* =====================================================
+       MARQUEE
+    ===================================================== */
+    .marquee-band {
+      background: var(--brand-surface);
+      border-top: 1px solid var(--brand-border);
+      border-bottom: 1px solid var(--brand-border);
+      padding: 0.75rem 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 0;
+      width: max-content;
+      animation: marqueeScroll 32s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marqueeScroll {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    .marquee-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0 2rem;
+      white-space: nowrap;
+      font-family: var(--font-body);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--brand-fg-muted);
+    }
+
+    .marquee-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--brand-accent);
+      flex-shrink: 0;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .marquee-track {
+        animation: none;
+      }
+    }
+
+    /* =====================================================
+       HERO
+    ===================================================== */
+    .page-hero {
+      position: relative;
+      min-height: 92vh;
+      display: flex;
+      align-items: center;
+      padding-top: 7rem;
+      padding-bottom: 5rem;
+      overflow: hidden;
+    }
+
+    .page-hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('assets/hero-digital-marketing.jpg');
+      background-size: cover;
+      background-position: center 40%;
+      z-index: 0;
+    }
+
+    .page-hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        105deg,
+        rgba(255,255,255,0.97) 0%,
+        rgba(255,255,255,0.90) 40%,
+        rgba(255,255,255,0.55) 70%,
+        rgba(255,255,255,0.20) 100%
+      );
+      z-index: 1;
+    }
+
+    .page-hero-content {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+    }
+
+    .page-hero-inner {
+      max-width: 640px;
+    }
+
+    .page-hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-body);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brand-accent);
+      background: var(--brand-accent-muted);
+      border: 1px solid var(--brand-border);
+      border-radius: 100px;
+      padding: 0.35rem 0.9rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .page-hero-kicker::before {
+      content: '';
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--brand-accent);
+      animation: pulse 2.4s ease-in-out -0.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50%       { opacity: 0.5; transform: scale(0.7); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-kicker::before { animation: none; }
+    }
+
+    .page-hero-inner h1 {
+      font-size: clamp(2.25rem, 5vw, 3.75rem);
+      font-weight: 700;
+      line-height: 1.08;
+      margin-bottom: 1.5rem;
+      color: var(--brand-fg);
+    }
+
+    .page-hero-inner h1 .accent-word {
+      color: var(--brand-accent);
+      position: relative;
+      display: inline-block;
+    }
+
+    .page-hero-inner h1 .accent-word::after {
+      content: '';
+      position: absolute;
+      bottom: 0.05em;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--brand-accent);
+      border-radius: 2px;
+      opacity: 0.35;
+      transform: scaleX(0);
+      transform-origin: left;
+      animation: underlineIn 0.8s var(--ease-out) 0.7s forwards;
+    }
+
+    @keyframes underlineIn {
+      to { transform: scaleX(1); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .page-hero-inner h1 .accent-word::after { animation: none; transform: scaleX(1); }
+    }
+
+    .page-hero-inner .hero-lede {
+      font-size: 1.0625rem;
+      color: var(--brand-fg-secondary);
+      max-width: 58ch;
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+
+    .page-hero-inner .hero-lede p + p {
+      margin-top: 0.75rem;
+    }
+
+    .page-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+      align-items: center;
+    }
+
+    .hero-trust {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 2rem;
+      font-size: 0.8125rem;
+      color: var(--brand-fg-muted);
+      font-family: var(--font-body);
+    }
+
+    .hero-trust-dots {
+      display: flex;
+      gap: 0.2rem;
+    }
+
+    .hero-trust-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--brand-accent);
+      opacity: 0.35;
+    }
+
+    .hero-trust-dot:nth-child(1) { opacity: 0.9; }
+    .hero-trust-dot:nth-child(2) { opacity: 0.6; }
+    .hero-trust-dot:nth-child(3) { opacity: 0.3; }
+
+    /* =====================================================
+       SERVICES GRID
+    ===================================================== */
+    .services-section {
+      padding: 6rem 0;
+      background: var(--brand-bg);
+    }
+
+    .services-intro-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+      margin-bottom: 4rem;
+    }
+
+    .services-intro-image {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .services-intro-image img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s var(--ease-out);
+    }
+
+    .services-intro-image:hover img {
+      transform: scale(1.03);
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .service-card {
+      background: var(--brand-surface);
+      border: 1px solid var(--brand-border);
+      border-radius: var(--radius-lg);
+      padding: 2rem;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.28s var(--ease-out),
+                  box-shadow 0.28s var(--ease-out),
+                  border-color 0.28s;
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(135deg, var(--brand-accent-muted) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity 0.28s var(--ease-out);
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(26, 77, 143, 0.28);
+    }
+
+    .service-card:hover::before {
+      opacity: 1;
+    }
+
+    .service-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-md);
+      background: var(--brand-accent-muted);
+      border: 1px solid var(--brand-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+      position: relative;
+      transition: background 0.28s;
+    }
+
+    .service-card:hover .service-icon {
+      background: rgba(26, 77, 143, 0.18);
+    }
+
+    .service-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: var(--brand-accent);
+      fill: none;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--brand-fg);
+      margin-bottom: 0.6rem;
+      position: relative;
+    }
+
+    .service-card p {
+      font-size: 0.9rem;
+      color: var(--brand-fg-secondary);
+      line-height: 1.65;
+      position: relative;
+    }
+
+    /* =====================================================
+       WHY US — DIFFERENTIATORS
+    ===================================================== */
+    .why-us-section {
+      padding: 6rem 0;
+      background: var(--brand-surface);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .why-us-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(26,77,143,0.05) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .split-band {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+      position: relative;
+      z-index: 1;
+    }
+
+    .split-image-col {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      align-self: stretch;
+    }
+
+    .split-image-col img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s var(--ease-out);
+    }
+
+    .split-image-col:hover img {
+      transform: scale(1.03);
+    }
+
+    .split-content-col {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .differentiator-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-top: 0.5rem;
+    }
+
+    .diff-item {
+      display: flex;
+      gap: 1.25rem;
+      align-items: flex-start;
+      padding: 1.5rem;
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-border);
+      border-radius: var(--radius-lg);
+      transition: transform 0.25s var(--ease-out),
+                  box-shadow 0.25s var(--ease-out),
+                  border-color 0.25s;
+    }
+
+    .diff-item:hover {
+      transform: translateX(4px);
+      box-shadow: var(--shadow-md);
+      border-color: rgba(26, 77, 143, 0.26);
+    }
+
+    .diff-number {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-md);
+      background: var(--brand-accent);
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .diff-text h3 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--brand-fg);
+      margin-bottom: 0.4rem;
+    }
+
+    .diff-text p {
+      font-size: 0.9rem;
+      color: var(--brand-fg-secondary);
+      line-height: 1.65;
+    }
+
+    /* =====================================================
+       HOW IT WORKS — PROCESS STEPS
+    ===================================================== */
+    .how-it-works-section {
+      padding: 6rem 0;
+      background: var(--brand-bg);
+    }
+
+    .process-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .process-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0;
+      position: relative;
+    }
+
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      left: 19px;
+      top: 24px;
+      bottom: 24px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--brand-accent) 0%, var(--brand-accent-muted) 100%);
+      border-radius: 2px;
+    }
+
+    .process-step {
+      display: flex;
+      gap: 1.25rem;
+      align-items: flex-start;
+      padding: 1.25rem 0 1.25rem 0;
+      position: relative;
+    }
+
+    .process-step + .process-step {
+      border-top: 1px solid var(--brand-border);
+    }
+
+    .process-step-number {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--brand-bg);
+      border: 2px solid var(--brand-accent);
+      color: var(--brand-accent);
+      font-family: var(--font-display);
+      font-size: 0.875rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      z-index: 1;
+      transition: background 0.25s, color 0.25s;
+    }
+
+    .process-step:hover .process-step-number {
+      background: var(--brand-accent);
+      color: #fff;
+    }
+
+    .process-step-content h3 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--brand-fg);
+      margin-bottom: 0.4rem;
+    }
+
+    .process-step-content p {
+      font-size: 0.9rem;
+      color: var(--brand-fg-secondary);
+      line-height: 1.65;
+    }
+
+    .process-image-col {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .process-image-col img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s var(--ease-out);
+    }
+
+    .process-image-col:hover img {
+      transform: scale(1.03);
+    }
+
+    .process-cta {
+      margin-top: 2rem;
+    }
+
+    /* =====================================================
+       CONTACT SECTION
+    ===================================================== */
+    .contact-section {
+      padding: 6rem 0;
+      background: var(--brand-surface);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .contact-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 50% at 50% 100%, rgba(26,77,143,0.06) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.5fr;
+      gap: 5rem;
+      align-items: start;
+      position: relative;
+      z-index: 1;
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2rem;
+    }
+
+    .contact-image {
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 2rem;
+    }
+
+    .contact-image img {
+      width: 100%;
+      aspect-ratio: 4/3;
+      object-fit: cover;
+      display: block;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .contact-detail-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-md);
+      background: var(--brand-accent-muted);
+      border: 1px solid var(--brand-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-detail-icon svg {
+      width: 18px;
+      height: 18px;
+      stroke: var(--brand-accent);
+      fill: none;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .contact-detail-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-detail-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--brand-fg-muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .contact-detail-value {
+      font-size: 0.9375rem;
+      color: var(--brand-fg);
+      font-weight: 500;
+    }
+
+    .contact-detail-value a {
+      color: var(--brand-accent);
+      transition: color 0.18s;
+    }
+
+    .contact-detail-value a:hover {
+      color: var(--brand-accent-2);
+    }
+
+    /* Contact form */
+    .contact-form-wrap {
+      background: var(--brand-bg);
+      border: 1px solid var(--brand-border);
+      border-radius: var(--radius-xl);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .contact-form-wrap h3 {
+      font-family: var(--font-display);
+      font-size: 1.375rem;
+      font-weight: 700;
+      color: var(--brand-fg);
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-form-wrap > p {
+      font-size: 0.9rem;
+      color: var(--brand-fg-secondary);
+      margin-bottom: 1.75rem;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .form-field label {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--brand-fg);
+      font-family: var(--font-body);
+    }
+
+    .form-field input,
+    .form-field textarea {
+      font-family: var(--font-body);
+      font-size: 0.9375rem;
+      color: var(--brand-fg);
+      background: var(--brand-surface);
+      border: 1.5px solid var(--brand-border);
+      border-radius: var(--radius-md);
+      padding: 0.7rem 1rem;
+      transition: border-color 0.18s, box-shadow 0.18s;
+      outline: none;
+      width: 100%;
+      resize: vertical;
+    }
+
+    .form-field input::placeholder,
+    .form-field textarea::placeholder {
+      color: var(--brand-fg-muted);
+    }
+
+    .form-field input:focus,
+    .form-field textarea:focus {
+      border-color: var(--brand-accent);
+      box-shadow: 0 0 0 3px rgba(26,77,143,0.12);
+    }
+
+    .form-field textarea {
+      min-height: 120px;
+    }
+
+    .form-submit-row {
+      margin-top: 0.5rem;
+    }
+
+    .form-submit-row .btn {
+      width: 100%;
+    }
+
+    .form-status {
+      margin-top: 1rem;
+      padding: 0.75rem 1rem;
+      border-radius: var(--radius-md);
+      font-size: 0.9rem;
+      font-family: var(--font-body);
+      display: none;
+    }
+
+    .form-status.success {
+      background: rgba(26,77,143,0.08);
+      border: 1px solid rgba(26,77,143,0.2);
+      color: var(--brand-accent-2);
+      display: block;
+    }
+
+    .form-status.error {
+      background: rgba(220,38,38,0.06);
+      border: 1px solid rgba(220,38,38,0.18);
+      color: #b91c1c;
+      display: block;
+    }
+
+    @media (pointer: coarse) {
+      .form-field input,
+      .form-field textarea {
+        min-height: 44px;
+      }
+    }
+
+    /* =====================================================
+       AMBIENT BACKGROUND LAYER
+    ===================================================== */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      overflow: hidden;
+      opacity: 0.4;
+    }
+
+    .ambient-orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+    }
+
+    .ambient-orb-1 {
+      width: 600px;
+      height: 600px;
+      top: -200px;
+      right: -100px;
+      background: radial-gradient(circle, rgba(26,77,143,0.08) 0%, transparent 70%);
+      animation: orbDrift1 60s ease-in-out -20s infinite alternate;
+    }
+
+    .ambient-orb-2 {
+      width: 400px;
+      height: 400px;
+      bottom: 20%;
+      left: -100px;
+      background: radial-gradient(circle, rgba(26,77,143,0.06) 0%, transparent 70%);
+      animation: orbDrift2 55s ease-in-out -15s infinite alternate;
+    }
+
+    @keyframes orbDrift1 {
+      from { transform: translate(0, 0) scale(1); }
+      to   { transform: translate(-60px, 80px) scale(1.1); }
+    }
+
+    @keyframes orbDrift2 {
+      from { transform: translate(0, 0) scale(1); }
+      to   { transform: translate(40px, -60px) scale(0.9); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ambient-orb { animation: none; }
+    }
+
+    /* =====================================================
+       DECORATIVE SVG DIVIDERS
+    ===================================================== */
+    .svg-divider {
+      display: block;
+      width: 100%;
+      height: 60px;
+      overflow: visible;
+    }
+
+    .drawn-line {
+      stroke: var(--brand-accent);
+      stroke-width: 1.5;
+      fill: none;
+      stroke-linecap: round;
+      opacity: 0.18;
+      stroke-dasharray: 1200;
+      stroke-dashoffset: 1200;
+      transition: stroke-dashoffset 1.4s var(--ease-out);
+    }
+
+    .drawn-line.in {
+      stroke-dashoffset: 0;
+    }
+
+    /* =====================================================
+       SECTION SEPARATORS
+    ===================================================== */
+    .section-sep {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .section-sep-line {
+      flex: 1;
+      height: 1px;
+      background: var(--brand-border);
+      border-radius: 1px;
+    }
+
+    .section-sep-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--brand-accent);
+      flex-shrink: 0;
+    }
+
+    /* =====================================================
+       RESPONSIVE
+    ===================================================== */
+    @media (max-width: 1024px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .split-band {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .split-image-col {
+        max-height: 360px;
+      }
+
+      .split-image-col img {
+        height: 100%;
+        max-height: 360px;
+      }
+
+      .process-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .process-image-col {
+        order: -1;
+      }
+
+      .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+      }
+
+      .services-intro-row {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .page-hero {
+        min-height: 85vh;
+        padding-top: 6rem;
+      }
+
+      .page-hero-scrim {
+        background: linear-gradient(
+          to bottom,
+          rgba(255,255,255,0.97) 0%,
+          rgba(255,255,255,0.90) 60%,
+          rgba(255,255,255,0.75) 100%
+        );
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-form-wrap {
+        padding: 1.75rem;
+      }
+
+      .section-heading {
+        font-size: 1.75rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 1rem;
+      }
+
+      .page-hero-inner h1 {
+        font-size: 2rem;
+      }
+
+      .page-hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .page-hero-actions .btn {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+    /* =====================================================
+       REDUCED MOTION — COMPLETE HONOR
+    ===================================================== */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-delay: 0ms !important;
+        transition-duration: 0.01ms !important;
+        transition-delay: 0ms !important;
+      }
+
+      .reveal,
+      .reveal-left,
+      .reveal-right {
+        opacity: 1;
+        transform: none;
+      }
+
+      .drawn-line {
+        stroke-dashoffset: 0;
+      }
+
+      body {
+        animation: none;
+        opacity: 1;
+      }
+    }
+  </style>
+<style id="split-band-fix">.split-band{align-items:stretch}.split-image-col img{height:100%;object-fit:cover}</style>
+</head>
+<body>
+<!-- lpb-header:start — edit partials/header.html, not this block -->
+<nav id="nav">
+  <style>
+    #nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1000;
+      background: transparent;
+      transition: background 0.4s ease, box-shadow 0.4s ease, backdrop-filter 0.4s ease;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+    }
+    #nav.scrolled {
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 1px 0 rgba(0,0,0,0.08);
+    }
+    #nav .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+    }
+    #nav .nav-brand {
+      display: flex;
+      align-items: center;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    #nav .nav-brand [data-lpb-logo] {
+      display: block;
+    }
+    #nav .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    #nav .nav-links a {
+      display: block;
+      padding: 8px 14px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      border-radius: 6px;
+      transition: color 0.2s ease, background 0.2s ease;
+      letter-spacing: 0.01em;
+    }
+    #nav.scrolled .nav-links a {
+      color: var(--brand-fg, #111111);
+    }
+    #nav:not(.scrolled) .nav-links a {
+      color: var(--brand-fg, #111111);
+    }
+    #nav .nav-links a:hover {
+      color: var(--brand-accent, #1a4d8f);
+      background: rgba(26,77,143,0.07);
+    }
+    #nav .nav-links a.nav-current {
+      color: var(--brand-accent, #1a4d8f);
+      font-weight: 600;
+    }
+    #nav .nav-cta {
+      flex-shrink: 0;
+    }
+    #nav .nav-cta a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 22px;
+      background: var(--brand-accent, #1a4d8f);
+      color: #fff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+      transition: background 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+    #nav .nav-cta a:hover {
+      background: var(--brand-accent-2, #133767);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 16px rgba(26,77,143,0.25);
+    }
+    #nav .nav-hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      width: 40px;
+      height: 40px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 6px;
+      border-radius: 6px;
+      transition: background 0.2s ease;
+    }
+    #nav .nav-hamburger:hover {
+      background: rgba(26,77,143,0.07);
+    }
+    #nav .nav-hamburger span {
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--brand-fg, #111111);
+      border-radius: 2px;
+      transition: transform 0.3s ease, opacity 0.3s ease;
+      transform-origin: center;
+    }
+    #nav.nav-open .nav-hamburger span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    #nav.nav-open .nav-hamburger span:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    #nav.nav-open .nav-hamburger span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+    #nav .nav-mobile-panel {
+      display: none;
+      position: fixed;
+      top: 68px;
+      left: 0;
+      right: 0;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid rgba(0,0,0,0.07);
+      padding: 16px 24px 24px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+      flex-direction: column;
+      gap: 4px;
+    }
+    #nav.nav-open .nav-mobile-panel {
+      display: flex;
+    }
+    #nav .nav-mobile-panel a {
+      display: block;
+      padding: 13px 14px;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--brand-fg, #111111);
+      text-decoration: none;
+      border-radius: 8px;
+      transition: color 0.2s ease, background 0.2s ease;
+    }
+    #nav .nav-mobile-panel a:hover {
+      color: var(--brand-accent, #1a4d8f);
+      background: rgba(26,77,143,0.07);
+    }
+    #nav .nav-mobile-panel .nav-mobile-cta {
+      margin-top: 12px;
+      display: block;
+      text-align: center;
+      padding: 13px 22px;
+      background: var(--brand-accent, #1a4d8f);
+      color: #fff;
+      font-weight: 600;
+      border-radius: 8px;
+      font-size: 0.95rem;
+    }
+    #nav .nav-mobile-panel .nav-mobile-cta:hover {
+      background: var(--brand-accent-2, #133767);
+    }
+    @media (max-width: 768px) {
+      #nav .nav-links,
+      #nav .nav-cta {
+        display: none;
+      }
+      #nav .nav-hamburger {
+        display: flex;
+      }
+    }
+    @media (min-width: 769px) {
+      #nav .nav-mobile-panel {
+        display: none !important;
+      }
+    }
+  </style>
+
+  <div class="nav-inner">
+    <a class="nav-brand" href="/">
+      <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/growthboost-digital.png" alt="GrowthBoost Digital logo" style="max-height:40px;width:auto;object-fit:contain;display:block" loading="lazy">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why-us">Why Us</a></li>
+      <li><a href="#how-it-works">How It Works</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#contact">Get Started</a>
+    </div>
+    <button class="nav-hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-mobile-panel">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+
+  <div class="nav-mobile-panel" id="nav-mobile-panel" role="navigation" aria-label="Mobile navigation">
+    <a href="#services">Services</a>
+    <a href="#why-us">Why Us</a>
+    <a href="#how-it-works">How It Works</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="nav-mobile-cta">Get Started</a>
+  </div>
+
+  <script>
+    (function() {
+      var nav = document.getElementById('nav');
+      if (!nav) return;
+
+      // Scroll state
+      function updateScrolled() {
+        if (window.scrollY > 24) {
+          nav.classList.add('scrolled');
+        } else {
+          nav.classList.remove('scrolled');
+        }
+      }
+      window.addEventListener('scroll', updateScrolled, { passive: true });
+      updateScrolled();
+
+      // Hamburger toggle
+      var hamburger = nav.querySelector('.nav-hamburger');
+      var mobilePanel = nav.querySelector('.nav-mobile-panel');
+      if (hamburger && mobilePanel) {
+        hamburger.addEventListener('click', function() {
+          var isOpen = nav.classList.toggle('nav-open');
+          hamburger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        });
+        // Close on link click
+        var mobileLinks = mobilePanel.querySelectorAll('a');
+        mobileLinks.forEach(function(link) {
+          link.addEventListener('click', function() {
+            nav.classList.remove('nav-open');
+            hamburger.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Smooth scroll for anchor links
+      function handleAnchorClick(e) {
+        var href = this.getAttribute('href');
+        if (href && href.startsWith('#')) {
+          var target = document.querySelector(href);
+          if (target) {
+            e.preventDefault();
+            var offset = 80;
+            var top = target.getBoundingClientRect().top + window.scrollY - offset;
+            window.scrollTo({ top: top, behavior: 'smooth' });
+          }
+        }
+      }
+      var allNavLinks = nav.querySelectorAll('a[href^="#"]');
+      allNavLinks.forEach(function(link) {
+        link.addEventListener('click', handleAnchorClick);
+      });
+
+      // Active section detection (optional runtime highlight)
+      var navLinks = nav.querySelectorAll('.nav-links a[href^="#"]');
+      if (navLinks.length > 0) {
+        var sectionIds = [];
+        navLinks.forEach(function(link) {
+          var id = link.getAttribute('href').replace('#', '');
+          if (id) sectionIds.push(id);
+        });
+        function updateActive() {
+          var scrollY = window.scrollY + 100;
+          var current = '';
+          sectionIds.forEach(function(id) {
+            var el = document.getElementById(id);
+            if (el && el.offsetTop <= scrollY) {
+              current = id;
+            }
+          });
+          navLinks.forEach(function(link) {
+            var id = link.getAttribute('href').replace('#', '');
+            if (id === current) {
+              link.classList.add('nav-current');
+            } else {
+              link.classList.remove('nav-current');
+            }
+          });
+        }
+        window.addEventListener('scroll', updateActive, { passive: true });
+        updateActive();
+      }
+    })();
+  </script>
+</nav>
+<!-- lpb-header:end -->
+<a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ambient background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb ambient-orb-1"></div>
+    <div class="ambient-orb ambient-orb-2"></div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ================================================
+         HERO
+    ================================================ -->
+    <section class="page-hero" id="hero">
+      <div class="page-hero-bg" aria-hidden="true"></div>
+      <div class="page-hero-scrim" aria-hidden="true"></div>
+      <div class="page-hero-content container">
+        <div class="page-hero-inner">
+
+          <p class="page-hero-kicker">Digital Marketing Agency</p>
+
+          <h1>
+            Digital Marketing That
+            <span class="accent-word">Moves the Needle</span>
+          </h1>
+
+          <div class="hero-lede">
+            <p>GrowthBoost Digital brings experienced professionals to every channel that matters: SEO, paid ads, social media, content, email, and web development. Every strategy is built on data, every result is tracked, and pricing is designed to stay accessible without cutting corners.</p>
+            <p>If you are ready to grow your business online with a team that is focused on outcomes, not vanity metrics, you are in the right place.</p>
+          </div>
+
+          <div class="page-hero-actions">
+            <a href="#contact" class="btn btn-primary">Get Started</a>
+            <a href="#services" class="btn btn-secondary">See Our Services</a>
+          </div>
+
+          <div class="hero-trust" aria-label="All major digital marketing channels covered">
+            <div class="hero-trust-dots" aria-hidden="true">
+              <span class="hero-trust-dot"></span>
+              <span class="hero-trust-dot"></span>
+              <span class="hero-trust-dot"></span>
+            </div>
+            SEO &nbsp;·&nbsp; Paid Ads &nbsp;·&nbsp; Social &nbsp;·&nbsp; Content &nbsp;·&nbsp; Email &nbsp;·&nbsp; Web
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         MARQUEE
+    ================================================ -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <!-- set 1 -->
+        <span class="marquee-item"><span class="marquee-dot"></span>SEO Optimization</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Google Ads Management</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Social Media Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Content Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Website Development</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Email Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Data-Driven Strategy</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Measurable Results</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Affordable Pricing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Performance Reporting</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Keyword Research</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Conversion Optimization</span>
+        <!-- set 2 (mirror for seamless loop) -->
+        <span class="marquee-item"><span class="marquee-dot"></span>SEO Optimization</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Google Ads Management</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Social Media Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Content Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Website Development</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Email Marketing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Data-Driven Strategy</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Measurable Results</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Affordable Pricing</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Performance Reporting</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Keyword Research</span>
+        <span class="marquee-item"><span class="marquee-dot"></span>Conversion Optimization</span>
+      </div>
+    </div>
+
+    <!-- ================================================
+         SERVICES
+    ================================================ -->
+    <section class="services-section" id="services">
+      <div class="container">
+
+        <div class="services-intro-row">
+          <div class="reveal">
+            <span class="section-kicker">What We Do</span>
+            <h2 class="section-heading">Every Channel.<br>One Team.</h2>
+            <p class="section-lede">From search visibility to inbox engagement, GrowthBoost Digital covers every major digital marketing channel under one roof.</p>
+          </div>
+          <div class="reveal reveal-right stagger-2">
+            <div class="services-intro-image">
+              <img src="assets/services-channels.jpg" alt="Flat-lay arrangement of six objects representing digital marketing channels including search, social, advertising, content, web, and email" loading="lazy" width="960" height="720">
+            </div>
+          </div>
+        </div>
+
+        <svg class="svg-divider" viewBox="0 0 1200 60" aria-hidden="true" preserveAspectRatio="none">
+          <path class="drawn-line" d="M 0 30 Q 300 10 600 30 Q 900 50 1200 30"/>
+        </svg>
+
+        <div class="services-grid">
+
+          <div class="service-card reveal stagger-1">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+            </div>
+            <h3>SEO Optimization</h3>
+            <p>We improve your website's organic search visibility through technical audits, on-page optimization, and content alignment so the right people find you before they find your competitors.</p>
+          </div>
+
+          <div class="service-card reveal stagger-2">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Social Media Marketing</h3>
+            <p>We build and manage social media presences that drive real engagement, grow relevant audiences, and connect your brand to the people most likely to become customers.</p>
+          </div>
+
+          <div class="service-card reveal stagger-3">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3>Google Ads</h3>
+            <p>Our paid search campaigns are built to convert, not just click. We set up, manage, and continuously refine Google Ads accounts to maximize return on every dollar you invest.</p>
+          </div>
+
+          <div class="service-card reveal stagger-4">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+            </div>
+            <h3>Content Marketing</h3>
+            <p>We produce purposeful content, from blog articles to landing page copy, that earns trust, supports your SEO goals, and moves prospective customers closer to a decision.</p>
+          </div>
+
+          <div class="service-card reveal stagger-5">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3>Website Development</h3>
+            <p>We design and build websites that are fast, clear, and built to convert visitors into leads. Every site we develop is grounded in your marketing goals, not just aesthetics.</p>
+          </div>
+
+          <div class="service-card reveal stagger-6">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <h3>Email Marketing</h3>
+            <p>We create and manage email campaigns that nurture your existing audience, re-engage past customers, and generate consistent revenue through well-timed, relevant messaging.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         WHY US
+    ================================================ -->
+    <section class="why-us-section" id="why-us">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-kicker">Why GrowthBoost Digital</span>
+          <h2 class="section-heading">What Sets Us Apart</h2>
+          <p class="section-lede">There is no shortage of digital marketing agencies. Here is what shapes how we work and why it matters to your business.</p>
+        </div>
+
+        <div class="split-band">
+
+          <div class="split-image-col reveal-left">
+            <img src="assets/why-us-team.jpg" alt="Two marketing professionals collaborating at a monitor showing a rising data chart in a bright modern office" loading="lazy" width="960" height="720">
+          </div>
+
+          <div class="split-content-col">
+            <div class="differentiator-list">
+
+              <div class="diff-item reveal stagger-1">
+                <div class="diff-number" aria-hidden="true">01</div>
+                <div class="diff-text">
+                  <h3>Experienced Professionals</h3>
+                  <p>Every service at GrowthBoost Digital is handled by specialists who work in that discipline daily, whether that is SEO, paid media, content, or development. You are not being handed off to generalists or junior staff learning on your budget.</p>
+                </div>
+              </div>
+
+              <div class="diff-item reveal stagger-2">
+                <div class="diff-number" aria-hidden="true">02</div>
+                <div class="diff-text">
+                  <h3>Affordable Pricing</h3>
+                  <p>Effective digital marketing should not require an enterprise budget. Our pricing is structured so that businesses can access professional-grade SEO, ads, content, and web development without overextending their resources.</p>
+                </div>
+              </div>
+
+              <div class="diff-item reveal stagger-3">
+                <div class="diff-number" aria-hidden="true">03</div>
+                <div class="diff-text">
+                  <h3>Data-Driven Strategies</h3>
+                  <p>We do not rely on guesswork or industry templates. Every campaign and strategy we build starts with real data: keyword research, audience analysis, competitive benchmarks, and channel-specific performance signals.</p>
+                </div>
+              </div>
+
+              <div class="diff-item reveal stagger-4">
+                <div class="diff-number" aria-hidden="true">04</div>
+                <div class="diff-text">
+                  <h3>Measurable Results</h3>
+                  <p>We track what matters and report on it clearly. From organic rankings and ad conversion rates to email open rates and website lead volume, you will always know exactly how your investment is performing.</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         HOW IT WORKS
+    ================================================ -->
+    <section class="how-it-works-section" id="how-it-works">
+      <div class="container">
+
+        <div class="section-header reveal">
+          <span class="section-kicker">How It Works</span>
+          <h2 class="section-heading">How We Work With You</h2>
+          <p class="section-lede">Getting started with GrowthBoost Digital is straightforward. Here is how a typical engagement takes shape.</p>
+        </div>
+
+        <div class="process-layout">
+
+          <div class="process-steps reveal-left" role="list">
+
+            <div class="process-step" role="listitem">
+              <div class="process-step-number" aria-hidden="true">1</div>
+              <div class="process-step-content">
+                <h3>Discovery</h3>
+                <p>We start by understanding your business, your current digital presence, and your goals. This means reviewing your website, your existing channels, and any performance data you have so we can identify what is working and what needs attention.</p>
+              </div>
+            </div>
+
+            <div class="process-step" role="listitem">
+              <div class="process-step-number" aria-hidden="true">2</div>
+              <div class="process-step-content">
+                <h3>Strategy</h3>
+                <p>Using what we learn in discovery, combined with data from keyword research, competitive analysis, and channel audits, we build a focused plan that prioritizes the highest-impact activities across SEO, ads, content, social, email, or web development.</p>
+              </div>
+            </div>
+
+            <div class="process-step" role="listitem">
+              <div class="process-step-number" aria-hidden="true">3</div>
+              <div class="process-step-content">
+                <h3>Execution</h3>
+                <p>Our team carries out the agreed strategy with precision. Whether that means launching a Google Ads campaign, publishing optimized content, building out email sequences, or developing new website pages, every task is executed by the right specialist.</p>
+              </div>
+            </div>
+
+            <div class="process-step" role="listitem">
+              <div class="process-step-number" aria-hidden="true">4</div>
+              <div class="process-step-content">
+                <h3>Reporting</h3>
+                <p>We measure results against clear benchmarks and share transparent, regular reporting. You will see exactly which activities are driving performance and where we are adjusting course based on the data.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="reveal-right stagger-2">
+            <div class="process-image-col">
+              <img src="assets/process-strategy.jpg" alt="Overhead view of a strategy notebook open on a table with four quadrant diagrams, pens, and a coffee cup in a clean workspace" loading="lazy" width="960" height="720">
+            </div>
+            <div class="process-cta">
+              <a href="#contact" class="btn btn-primary">Get Started</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================
+         CONTACT
+    ================================================ -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+
+        <div class="section-header centered reveal">
+          <span class="section-kicker">Contact</span>
+          <h2 class="section-heading">Get in Touch</h2>
+          <p class="section-lede">Ready to start growing your business online? Send us a message and a member of the GrowthBoost Digital team will get back to you to discuss your goals and how we can help.</p>
+        </div>
+
+        <div class="contact-layout">
+
+          <div class="contact-info reveal-left">
+
+            <div class="contact-image">
+              <img src="assets/contact-reach-out.jpg" alt="Hands resting on a laptop keyboard in a calm bright workspace with a small plant and ceramic mug suggesting an approachable point of contact" loading="lazy" width="960" height="720">
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div class="contact-detail-text">
+                <span class="contact-detail-label">Email</span>
+                <span class="contact-detail-value">
+                  <a href="mailto:shrutikapile16@gmail.com">shrutikapile16@gmail.com</a>
+                </span>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="contact-form-wrap reveal-right stagger-2">
+            <h3>Send a Message</h3>
+            <p>Tell us about your business and what you are looking to achieve. We will follow up to discuss how we can help.</p>
+
+            <form id="contact-form" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="cf-name">Name <span aria-hidden="true">*</span></label>
+                  <input type="text" id="cf-name" name="name" placeholder="Your name" required autocomplete="name">
+                </div>
+                <div class="form-field">
+                  <label for="cf-email">Email <span aria-hidden="true">*</span></label>
+                  <input type="email" id="cf-email" name="email" placeholder="your@email.com" required autocomplete="email">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="cf-phone">Phone</label>
+                  <input type="tel" id="cf-phone" name="phone" placeholder="Your phone number" autocomplete="tel">
+                </div>
+                <div class="form-field">
+                  <label for="cf-company">Company</label>
+                  <input type="text" id="cf-company" name="company" placeholder="Your company" autocomplete="organization">
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="cf-message">Message <span aria-hidden="true">*</span></label>
+                <textarea id="cf-message" name="message" placeholder="Tell us about your goals and what you are looking to achieve..." required></textarea>
+              </div>
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary" id="cf-submit">Get Started</button>
+              </div>
+              <div class="form-status" id="cf-status" role="alert" aria-live="polite"></div>
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================================================
+       MAIN SCRIPT
+  ================================================ -->
+  <script>
+    (function () {
+      'use strict';
+
+      // ---- Scroll-reveal via IntersectionObserver ----
+      try {
+        var revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .drawn-line');
+        if (revealEls.length) {
+          var observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                var el = entry.target;
+                // small delay so stagger classes in CSS still fire
+                requestAnimationFrame(function () {
+                  el.classList.add('in');
+                });
+                observer.unobserve(el);
+              }
+            });
+          }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+          revealEls.forEach(function (el) {
+            observer.observe(el);
+          });
+        }
+      } catch (e) {}
+
+      // ---- Stagger cleanup after entrance (prevent hover lag) ----
+      try {
+        document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(function (el) {
+          el.addEventListener('transitionend', function cleanStagger() {
+            el.style.transitionDelay = '0s';
+            el.removeEventListener('transitionend', cleanStagger);
+          }, { once: true });
+        });
+      } catch (e) {}
+
+      // ---- Pause animations on hidden tab ----
+      try {
+        document.addEventListener('visibilitychange', function () {
+          if (document.hidden) {
+            document.body.classList.add('tab-hidden');
+          } else {
+            document.body.classList.remove('tab-hidden');
+          }
+        });
+      } catch (e) {}
+
+      // ---- Smooth scroll for in-page anchors ----
+      try {
+        document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+          anchor.addEventListener('click', function (e) {
+            var target = document.querySelector(anchor.getAttribute('href'));
+            if (target) {
+              e.preventDefault();
+              target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+          });
+        });
+      } catch (e) {}
+
+    })();
+  </script>
+
+  <!-- ================================================
+       CONTACT FORM SCRIPT (isolated)
+  ================================================ -->
+  <script>
+    (function () {
+      'use strict';
+      const PROJECT_ID = "growthboost-digital";
+
+      var form = document.getElementById('contact-form');
+      if (!form) return;
+
+      var submitBtn = document.getElementById('cf-submit');
+      var statusEl = document.getElementById('cf-status');
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+
+        var nameEl    = document.getElementById('cf-name');
+        var emailEl   = document.getElementById('cf-email');
+        var phoneEl   = document.getElementById('cf-phone');
+        var companyEl = document.getElementById('cf-company');
+        var messageEl = document.getElementById('cf-message');
+
+        if (!nameEl || !emailEl || !messageEl) return;
+
+        var name    = nameEl.value.trim();
+        var email   = emailEl.value.trim();
+        var phone   = phoneEl ? phoneEl.value.trim() : '';
+        var company = companyEl ? companyEl.value.trim() : '';
+        var message = messageEl.value.trim();
+
+        if (!name || !email || !message) {
+          if (statusEl) {
+            statusEl.className = 'form-status error';
+            statusEl.textContent = 'Please fill in your name, email, and message.';
+          }
+          return;
+        }
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Sending...';
+        }
+
+        if (statusEl) {
+          statusEl.className = 'form-status';
+          statusEl.textContent = '';
+        }
+
+        fetch('https://studio.forgegrowth.agency/api/leads', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            projectId: PROJECT_ID,
+            name:      name,
+            email:     email,
+            phone:     phone,
+            company:   company,
+            message:   message
+          })
+        })
+        .then(function (res) {
+          return res.json().then(function (data) {
+            return { ok: res.ok, status: res.status, data: data };
+          });
+        })
+        .then(function (result) {
+          if (result.ok) {
+            if (statusEl) {
+              statusEl.className = 'form-status success';
+              statusEl.textContent = 'Thank you! A member of our team will be in touch with you shortly.';
+            }
+            form.reset();
+          } else {
+            var msg = (result.data && result.data.error)
+              ? result.data.error
+              : 'Something went wrong. Please try again or email us directly.';
+            if (statusEl) {
+              statusEl.className = 'form-status error';
+              statusEl.textContent = msg;
+            }
+          }
+        })
+        .catch(function () {
+          if (statusEl) {
+            statusEl.className = 'form-status error';
+            statusEl.textContent = 'Could not send your message. Please email us directly at shrutikapile16@gmail.com.';
+          }
+        })
+        .finally(function () {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = 'Get Started';
+          }
+        });
+      });
+    })();
+  </script><!-- lpb-footer:start — edit partials/footer.html, not this block -->
+<footer id="footer">
+  <style>
+    #footer {
+      background: var(--brand-fg, #111111);
+      color: rgba(255,255,255,0.75);
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      padding: 64px 24px 32px;
+    }
+    #footer .footer-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    #footer .footer-top {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 48px 40px;
+      padding-bottom: 48px;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    #footer .footer-brand-col {}
+    #footer .footer-brand-logo {
+      margin-bottom: 16px;
+    }
+    #footer .footer-brand-logo [data-lpb-logo] {
+      display: block;
+    }
+    #footer .footer-tagline {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: rgba(255,255,255,0.6);
+      max-width: 280px;
+      margin: 0 0 24px;
+    }
+    #footer .footer-contact-inline {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    #footer .footer-contact-inline a {
+      color: rgba(255,255,255,0.65);
+      font-size: 0.875rem;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    #footer .footer-contact-inline a:hover {
+      color: var(--brand-accent, #1a4d8f);
+    }
+    #footer .footer-col-heading {
+      font-family: var(--font-display, 'Space Grotesk', system-ui, sans-serif);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.4);
+      margin: 0 0 20px;
+    }
+    #footer .footer-nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    #footer .footer-nav-list a {
+      color: rgba(255,255,255,0.7);
+      font-size: 0.9rem;
+      text-decoration: none;
+      transition: color 0.2s ease;
+      display: inline-block;
+    }
+    #footer .footer-nav-list a:hover {
+      color: #fff;
+    }
+    #footer .footer-cta-col {}
+    #footer .footer-cta-text {
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: rgba(255,255,255,0.6);
+      margin: 0 0 20px;
+    }
+    #footer .footer-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 11px 24px;
+      background: var(--brand-accent, #1a4d8f);
+      color: #fff;
+      font-family: var(--font-body, 'Inter', system-ui, sans-serif);
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+      border-radius: 8px;
+      letter-spacing: 0.02em;
+      transition: background 0.2s ease, transform 0.15s ease;
+      white-space: nowrap;
+    }
+    #footer .footer-cta-btn:hover {
+      background: var(--brand-accent-2, #133767);
+      transform: translateY(-1px);
+    }
+    #footer .footer-bottom {
+      padding-top: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    #footer .footer-copy {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.35);
+      margin: 0;
+    }
+    #footer .footer-legal-note {
+      font-size: 0.8rem;
+      color: rgba(255,255,255,0.3);
+      margin: 0;
+      text-align: right;
+    }
+    @media (max-width: 768px) {
+      #footer .footer-top {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+      #footer .footer-tagline {
+        max-width: 100%;
+      }
+      #footer .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+      }
+      #footer .footer-legal-note {
+        text-align: left;
+      }
+    }
+  </style>
+
+  <div class="footer-inner">
+    <div class="footer-top">
+
+      <div class="footer-brand-col">
+        <div class="footer-brand-logo">
+          <img src="https://pvrcpiefixytcqxneunr.supabase.co/storage/v1/object/public/lpb-images/logos/growthboost-digital.png" alt="GrowthBoost Digital logo" style="max-height:32px;width:auto;object-fit:contain;display:block" loading="lazy">
+        </div>
+        <p class="footer-tagline">Helping businesses grow through smart digital strategies, honest advice, and work that actually moves the needle.</p>
+        <div class="footer-contact-inline">
+          <a href="mailto:shrutikapile16@gmail.com">shrutikapile16@gmail.com</a>
+        </div>
+      </div>
+
+      <div>
+        <p class="footer-col-heading">Navigation</p>
+        <ul class="footer-nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-cta-col">
+        <p class="footer-col-heading">Ready to grow?</p>
+        <p class="footer-cta-text">Let's talk about what your business needs and how we can help you get there.</p>
+        <a href="#contact" class="footer-cta-btn">Start a Conversation</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">&copy; <span id="footer-year"></span> All rights reserved.</p>
+      <p class="footer-legal-note">Built with care. No jargon, no fluff.</p>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      try {
+        var yearEl = document.getElementById('footer-year');
+        if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+        // Smooth scroll for footer anchor links
+        var footerLinks = document.querySelectorAll('#footer a[href^="#"]');
+        footerLinks.forEach(function(link) {
+          link.addEventListener('click', function(e) {
+            var href = this.getAttribute('href');
+            if (href && href.startsWith('#')) {
+              var target = document.querySelector(href);
+              if (target) {
+                e.preventDefault();
+                var offset = 80;
+                var top = target.getBoundingClientRect().top + window.scrollY - offset;
+                window.scrollTo({ top: top, behavior: 'smooth' });
+              }
+            }
+          });
+        });
+      } catch(e) {}
+    })();
+  </script>
+</footer>
+<!-- lpb-footer:end -->
+</body>
+</html>
+
